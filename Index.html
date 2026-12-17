@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vikram Adithya Vegaraju: Videographer, Editor and Designer</title>
+<meta name="claude:search" content="Colourful one-page portfolio website for Vikram Adithya Vegaraju, a videographer, video editor, graphic designer and content creator based in Abu Dhabi. It has hand-drawn scribbles, an editing-timeline graphic, sketches of thumbnail, poster and merch design formats, his live-event and sound design work, his workflow and contact details. Also known as a creative resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Caveat:wght@600&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBFAFF;--surface:#FFFFFF;--ink:#14142B;--muted:#53536E;--line:#D9D7EA;
+  --pink:#FF3D81;--yellow:#FFD21F;--blue:#2F5BFF;--green:#12C68F;--orange:#FF7A1A;--fix:#14142B;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --hand:"Caveat","Comic Sans MS",cursive;
+  --body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#11111E;--surface:#1B1B2E;--ink:#F6F5FF;--muted:#B2B0CC;--line:#34344F;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11111E;--surface:#1B1B2E;--ink:#F6F5FF;--muted:#B2B0CC;--line:#34344F;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;overflow-x:hidden}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem;position:relative}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;letter-spacing:-.025em}
+h1{font-size:clamp(2.6rem,9vw,5.8rem);font-weight:800;max-width:13ch}
+h2{font-size:clamp(1.9rem,5vw,3rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:800}
+p{margin:0}
+.hand{font-family:var(--hand);font-weight:600;font-size:1.5rem;line-height:1.1}
+.deco{position:absolute;pointer-events:none}
+
+/* hero */
+header.hero{padding:3rem 0 2.5rem;position:relative}
+.hero .hi{color:var(--pink);transform:rotate(-4deg);display:inline-block;margin-bottom:.5rem}
+.hero .lede{margin-top:1.5rem;max-width:36rem;color:var(--muted);font-size:1.15rem}
+.hero .lede strong{color:var(--ink);font-weight:500}
+.status{display:inline-block;margin-top:1.5rem;padding:.45rem 1rem;border:2px solid var(--ink);border-radius:999px;font-weight:500;background:var(--yellow);color:var(--fix);transform:rotate(-1.5deg)}
+.squig{display:block;margin-top:1rem;width:min(22rem,80%)}
+.squig path{stroke-dasharray:500;stroke-dashoffset:500;animation:draw 1.6s ease-out .2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* timeline */
+.nle{margin-top:2.5rem;border:2px solid var(--ink);border-radius:14px;background:var(--surface);overflow:hidden;box-shadow:6px 6px 0 var(--ink)}
+.nle-scroll{overflow-x:auto}
+.nle-inner{min-width:640px;position:relative;padding:.75rem .75rem .75rem 0}
+.ruler{height:20px;margin-left:5rem;background:repeating-linear-gradient(to right,var(--line) 0 1px,transparent 1px 8.333%);border-bottom:1px solid var(--line);margin-bottom:.5rem}
+.track{display:flex;align-items:center;height:44px;margin-bottom:6px}
+.track>b{flex:0 0 5rem;padding-left:.9rem;font-family:var(--display);font-weight:800;font-size:.9rem}
+.lane{position:relative;flex:1;height:100%}
+.clip{position:absolute;top:0;bottom:0;border-radius:8px;border:2px solid var(--fix);padding:0 .6rem;display:flex;align-items:center;font-size:.9rem;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--fix)}
+.o{background:var(--orange)}.b{background:var(--blue);color:#fff}.y{background:var(--yellow)}.p{background:var(--pink)}
+.playhead{position:absolute;top:0;bottom:0;left:5rem;width:3px;background:var(--ink);animation:sweep 3.4s cubic-bezier(.5,0,.2,1) forwards}
+.playhead::before{content:"";position:absolute;top:0;left:-6px;border:7px solid transparent;border-top-color:var(--ink)}
+@keyframes sweep{from{left:5rem}to{left:calc(100% - .75rem)}}
+.nle-note{padding:.7rem .9rem;border-top:2px solid var(--ink);background:var(--green);color:var(--fix);font-weight:500}
+
+section{padding:4rem 0;position:relative}
+.intro{margin-top:.75rem;color:var(--muted);max-width:38rem}
+.kinds{display:inline-block;padding:.2rem .7rem;border:2px solid var(--fix);border-radius:6px;font-size:.9rem;font-weight:500;color:var(--fix)}
+
+/* what I do */
+.grid{display:grid;gap:1.1rem;margin-top:2rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.card{padding:1.25rem;border:2px solid var(--fix);color:var(--fix);box-shadow:5px 5px 0 var(--ink)}
+.card p{margin-top:.5rem}
+.card:nth-child(5n+1){background:var(--yellow);border-radius:18px 6px 18px 6px;transform:rotate(-1deg)}
+.card:nth-child(5n+2){background:var(--pink);border-radius:6px 18px 6px 18px;transform:rotate(1deg)}
+.card:nth-child(5n+3){background:var(--green);border-radius:18px;transform:rotate(-.5deg)}
+.card:nth-child(5n+4){background:var(--orange);border-radius:6px 18px 18px 6px;transform:rotate(1.2deg)}
+.card:nth-child(5n+5){background:var(--blue);color:#fff;border-radius:18px 18px 6px 18px;transform:rotate(-1.2deg)}
+.card .tag{font-family:var(--hand);font-weight:600;font-size:1.35rem;line-height:1;display:block;margin-bottom:.35rem}
+
+/* design formats */
+.formats{display:grid;gap:1.5rem;margin-top:2rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));align-items:end}
+.formats figure{margin:0}
+.formats svg{width:100%;height:auto;display:block;border:2px solid var(--ink);border-radius:12px;box-shadow:5px 5px 0 var(--ink);background:var(--surface)}
+.formats figcaption{margin-top:.75rem;font-weight:500}
+.formats figcaption span{display:block;color:var(--muted);font-weight:400;font-size:.95rem}
+.fnote{margin-top:1.5rem;color:var(--pink)}
+
+/* work */
+.work{list-style:none;margin:2rem 0 0;padding:0}
+.work li{display:grid;gap:.5rem;padding:1.25rem 0;border-bottom:2px dashed var(--line)}
+.work p{color:var(--muted);max-width:40rem;margin-top:.25rem}
+.work li:nth-child(4n+1) .kinds{background:var(--pink)}.work li:nth-child(4n+2) .kinds{background:var(--yellow)}.work li:nth-child(4n+3) .kinds{background:var(--green)}.work li:nth-child(4n+4) .kinds{background:var(--orange)}
+.work .kinds{justify-self:start}
+@media(min-width:760px){.work li{grid-template-columns:16rem 1fr;gap:2rem;align-items:start}}
+
+/* steps */
+.steps{margin:2rem 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.steps li{counter-increment:s;padding-top:.9rem;border-top:6px solid var(--blue)}
+.steps li:nth-child(5n+1){border-color:var(--pink)}.steps li:nth-child(5n+2){border-color:var(--yellow)}.steps li:nth-child(5n+3){border-color:var(--green)}.steps li:nth-child(5n+4){border-color:var(--orange)}
+.steps li::before{content:counter(s);font-family:var(--hand);font-weight:600;font-size:1.8rem;line-height:1}
+.steps p{color:var(--muted);margin-top:.25rem}
+
+.stack{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.75rem 0 0;padding:0;list-style:none}
+.stack li{padding:.35rem .9rem;border:2px solid var(--ink);border-radius:999px;background:var(--surface);font-weight:500}
+.stack li:nth-child(3n+1){background:var(--yellow);color:var(--fix)}.stack li:nth-child(3n+2){background:var(--pink);color:var(--fix)}.stack li:nth-child(3n+3){background:var(--green);color:var(--fix)}
+
+.contact{background:var(--blue);color:#fff;border-radius:28px 28px 0 0;margin-top:2rem}
+.contact .intro{color:#E4EAFF}
+.contact a.big{display:inline-block;margin-top:1.25rem;font-family:var(--display);font-weight:800;font-size:clamp(1.4rem,5.5vw,2.8rem);color:#fff;text-decoration-thickness:4px;text-underline-offset:7px;text-decoration-color:var(--yellow);word-break:break-all}
+.contact .links{margin-top:1.25rem}
+.contact .links a{color:#fff;font-weight:500}
+.contact :focus-visible{outline-color:var(--yellow)}
+footer{padding:1.5rem 0 2.5rem;background:var(--blue);color:#E4EAFF;font-size:.95rem}
+
+.deco.wide{display:none}@media(min-width:960px){.deco.wide{display:block}}
+.status{transform:none}
+.card:nth-child(n){transform:none}
+.card{transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.clip{cursor:pointer;transition:transform .15s}.clip:hover{transform:translateY(-2px)}.clip.on{box-shadow:inset 0 0 0 3px var(--ink)}
+.nle-note{min-height:3.6rem}
+.hookbox{margin-top:1.5rem;padding:2rem 1.5rem;background:var(--pink);color:var(--fix);border:2px solid var(--fix);border-radius:14px;box-shadow:6px 6px 0 var(--ink);font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,5vw,2.6rem);line-height:1.1;min-height:8rem;display:flex;align-items:center}
+.spin{margin-top:1.25rem;padding:.7rem 1.3rem;border:2px solid var(--ink);border-radius:999px;background:var(--yellow);color:var(--fix);font:inherit;font-weight:500;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.spin:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.formats{align-items:stretch}
+.fmt{padding:1.5rem;border:2px solid var(--fix);box-shadow:5px 5px 0 var(--ink);min-height:16rem;display:flex;flex-direction:column;color:var(--fix);transition:transform .15s,box-shadow .15s}
+.fmt:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.fmt .hand{font-size:1.6rem}
+.fmt .big{font-family:var(--display);font-weight:800;font-size:clamp(1.7rem,4vw,2.2rem);line-height:1.05;letter-spacing:-.02em;margin:.75rem 0}
+.fmt h3{margin-top:auto;padding-top:1rem}
+.f1{background:var(--blue);color:#fff;border-radius:18px 6px 18px 6px}.f2{background:var(--yellow);border-radius:6px 18px 6px 18px}.f3{background:var(--pink);border-radius:18px}
+@media (prefers-reduced-motion: reduce){.playhead{animation:none;left:calc(100% - .75rem)}.squig path{animation:none;stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <svg class="deco wide" style="right:1rem;top:-.5rem;width:84px" viewBox="0 0 80 80" aria-hidden="true"><path d="M40 4l9 24 26 2-20 17 7 25-22-14-22 14 7-25L5 30l26-2z" fill="#FFD21F" stroke="#14142B" stroke-width="3" stroke-linejoin="round"/></svg>
+    
+    <span class="hand hi">hi, I’m Vikram!</span>
+    <h1>I write it, shoot it, cut it, score it and design the poster.</h1>
+    <p class="lede"><strong>Vikram Adithya Vegaraju</strong> is a filmmaker turned content creator in Abu Dhabi. Nine years of writing scripts, shooting films, scoring scenes and throwing live events taught me one thing: attention is won in the first second and kept by craft. I bring both to social.</p>
+    <span class="status">Available immediately. Needs employment visa sponsorship.</span>
+
+    <div class="nle" role="img" aria-label="Editing timeline showing script, video, audio and design work">
+      <div class="nle-scroll"><div class="nle-inner">
+        <div class="ruler"></div>
+        <div class="track"><b>Script</b><div class="lane">
+          <span class="clip o" style="left:0;width:30%">Screenplays</span>
+          <span class="clip o" style="left:31%;width:28%">Dialogue</span>
+          <span class="clip o" style="left:60%;width:40%">Hooks and captions</span></div></div>
+        <div class="track"><b>Video</b><div class="lane">
+          <span class="clip b" style="left:0;width:34%">Holi Grail</span>
+          <span class="clip b" style="left:35%;width:28%">Short films</span>
+          <span class="clip b" style="left:64%;width:36%">Reels and promos</span></div></div>
+        <div class="track"><b>Audio</b><div class="lane">
+          <span class="clip y" style="left:0;width:36%">Sasivadane, sound design</span>
+          <span class="clip y" style="left:37%;width:30%">Dreamcatcher, foley</span>
+          <span class="clip y" style="left:68%;width:32%">Mix and master</span></div></div>
+        <div class="track"><b>Design</b><div class="lane">
+          <span class="clip p" style="left:0;width:32%">Thumbnails</span>
+          <span class="clip p" style="left:33%;width:32%">Posters</span>
+          <span class="clip p" style="left:66%;width:34%">Merch</span></div></div>
+        <div class="playhead" aria-hidden="true"></div>
+      </div></div>
+      <p class="nle-note" id="note">Tap any clip to see what’s inside. One person across all four tracks, so a reel doesn’t wait on four handoffs.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="what-i-do">
+  <div class="wrap">
+    <h2>What I do</h2>
+    <p class="intro">Content with a job to do: win the first second, then give people a reason to act. Film craft on the outside, commercial thinking on the inside.</p>
+    <div class="grid">
+      <div class="card"><span class="tag">move it</span><h3>Reels, promos and films</h3><p>Short-form video for Instagram and Facebook, built around a hook in the first second. As a filmmaker, I also make long-form.</p></div>
+      <div class="card"><span class="tag">click it</span><h3>Thumbnails and graphics</h3><p>Thumbnails and social graphics designed to get the click, in Photoshop and Illustrator.</p></div>
+      <div class="card"><span class="tag">pin it</span><h3>Posters and merch</h3><p>Event posters, promo creatives and merchandise design that carry a brand off-screen too.</p></div>
+      <div class="card"><span class="tag">frame it</span><h3>Filming</h3><p>Planned and run-and-gun shoots on the DJI Osmo Pocket 3, with Røde and MXL microphones for clean sound.</p></div>
+      <div class="card"><span class="tag">cut it</span><h3>Editing and colour</h3><p>Premiere Pro, After Effects and DaVinci Resolve Studio, with motion graphics and captions where they help.</p></div>
+      <div class="card"><span class="tag">hear it</span><h3>Sound and music</h3><p>Sound design, foley, mixing and original music, so audio never feels like an afterthought.</p></div>
+      <div class="card"><span class="tag">say it</span><h3>Scripts, hooks and captions</h3><p>Concepts and copy written in house, backed by years of screenwriting for feature films.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="hooks">
+  <div class="wrap">
+    <h2>Hooks I’d test</h2>
+    <p class="intro">The first second decides everything. Tap for another opening line.</p>
+    <div class="hookbox" aria-live="polite"><p id="hook">Stop scrolling. This takes four seconds.</p></div>
+    <button class="spin" id="spin" type="button">Spin another hook</button>
+  </div>
+</section>
+
+<section id="design">
+  <div class="wrap">
+    <svg class="deco wide" style="right:1rem;top:1rem;width:70px" viewBox="0 0 70 70" aria-hidden="true"><path d="M6 40 Q 20 6 34 36 T 64 20" fill="none" stroke="#12C68F" stroke-width="6" stroke-linecap="round"/></svg>
+    <h2>What I design</h2>
+    <p class="intro">Thumbnails, posters and merch: the things people see before they press play. Three formats I work in, each with one job: get noticed.</p>
+    <div class="formats">
+      <div class="fmt f1"><span class="hand">click it</span><p class="big">Built to earn the click.</p><p>Thumbnails with one idea, big type and a shape or face that stops the thumb.</p><h3>Thumbnails</h3></div>
+      <div class="fmt f2"><span class="hand">see it</span><p class="big">Readable from across the room.</p><p>Posters where colour, shape and type sell the night before anyone reads the details.</p><h3>Posters</h3></div>
+      <div class="fmt f3"><span class="hand">wear it</span><p class="big">Looks good on fabric, not only on screen.</p><p>Graphics and prints designed to be worn, not just posted.</p><h3>Merch</h3></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Work I can show</h2>
+    <p class="intro">Most of my film and OTT credits sit under NDA, so this lists projects that are mine to share.</p>
+    <ul class="work">
+      <li><span class="kinds">Live event, March 2026</span><div><h3>Holi Grail: The First Chapter</h3><p>A Holi festival and pool party at Restro 91 in Bengaluru, with 200+ guests, DJs, music, food and colours, held with Swiggy Scenes. I worked across media, hospitality and operations teams to promote it and run it.</p></div></li>
+      <li><span class="kinds">Events company, India</span><div><h3>Monkeyworx Creative</h3><p>The events company I run. Holi Grail was our first event.</p></div></li>
+      <li><span class="kinds">Film channel, launching soon</span><div><h3>Frameology.lab</h3><p>Everything about films: how I write, how I would pitch a film, and film reviews with no ratings, only raw opinions.</p></div></li>
+      <li><span class="kinds">Sound design, Prime Video India</span><div><h3>Sasivadane and Dreamcatcher</h3><p>Sound design and foley for two feature films, the audio work that makes a cut feel finished.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="how-i-work">
+  <div class="wrap">
+    <h2>How I work</h2>
+    <p class="intro">Built for working inside a team, alongside a marketing lead, on a steady flow of content rather than one-off jobs.</p>
+    <ol class="steps">
+      <li><h3>Discussion</h3><p>Talk through the goal, audience and offer with the team.</p></li>
+      <li><h3>Idea and script</h3><p>The concept, hook and call to action, written down.</p></li>
+      <li><h3>Location recce</h3><p>Check light, sound and access before shoot day.</p></li>
+      <li><h3>Shot list</h3><p>Every shot planned, so shoot day stays tight.</p></li>
+      <li><h3>Shoot</h3><p>Filmed to the shot list.</p></li>
+      <li><h3>Extra footage</h3><p>Extra angles and B-roll captured so the edit has options.</p></li>
+      <li><h3>Edit</h3><p>Cut, graded and sound-finished for each platform’s format and length.</p></li>
+      <li><h3>Submit</h3><p>Delivered in the right formats and on time, ready to post.</p></li>
+    </ol>
+    <ul class="stack">
+      <li>Premiere Pro</li><li>After Effects</li><li>DaVinci Resolve Studio</li><li>Final Cut Pro</li>
+      <li>Photoshop</li><li>Illustrator</li><li>Logic Pro X</li><li>Adobe Audition</li><li>DJI Osmo Pocket 3</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <span class="hand" style="color:var(--yellow);display:inline-block;transform:rotate(-3deg)">say hello!</span>
+    <h2>Let’s make something.</h2>
+    <p class="intro">Hiring for social, video, design or content? I’m in Abu Dhabi and can start right away, subject to visa sponsorship.</p>
+    <a class="big" href="mailto:vikramvegaraju@gmail.com">vikramvegaraju@gmail.com</a>
+    <div class="links"><a href="https://www.linkedin.com/in/vikramvegaraju">LinkedIn</a></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">Vikram Adithya Vegaraju, Abu Dhabi, UAE. Client work under NDA is available to discuss on request.</div></footer>
+<script>
+(function(){
+ var notes={"Screenplays":"15 original feature screenplays, plus script work on 20+ film projects.","Dialogue":"Dialogue and character arcs for Telugu feature films.","Hooks and captions":"Short, sharp lines written to stop the scroll.","Holi Grail":"200+ guests, one pool party, a lot of colour. March 2026, Bengaluru.","Short films":"Shot, edited, graded and sound-designed end to end.","Reels and promos":"Vertical video built around the first second.","Sasivadane, sound design":"Feature film on Prime Video India.","Dreamcatcher, foley":"Feature film on Prime Video India.","Mix and master":"Mixing and surround-sound mastering for songs, short films and YouTube productions.","Thumbnails":"Big type, one idea, built to earn the click.","Posters":"Shapes and type that read from across a room.","Merch":"Prints that work on fabric, not only on screen."};
+ var n=document.getElementById("note"),clips=document.querySelectorAll(".clip");
+ clips.forEach(function(c){
+  var k=c.textContent.trim();c.tabIndex=0;c.setAttribute("role","button");
+  function go(){clips.forEach(function(x){x.classList.remove("on")});c.classList.add("on");n.textContent=k+": "+(notes[k]||"")}
+  c.addEventListener("click",go);
+  c.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+ var hooks=["Stop scrolling. This takes four seconds.","Nobody tells you what happens before the party starts.","The cut you never notice is the one that works.","I wrote this film in a week. Here is what I’d change.","Your thumbnail has one second. Here’s how to spend it.","Three shots that make any venue look sold out."],i=0,h=document.getElementById("hook");
+ document.getElementById("spin").addEventListener("click",function(){i=(i+1)%hooks.length;h.textContent=hooks[i]});
+})();
+</script>
+</body>
+</html>
